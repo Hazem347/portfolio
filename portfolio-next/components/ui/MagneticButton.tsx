@@ -7,7 +7,7 @@ interface MagneticButtonProps {
   className?: string;
   style?: React.CSSProperties;
   href?: string;
-  onClick?: () => void;
+  onClick?: (e: React.MouseEvent) => void;
   download?: boolean;
   strength?: number;
   id?: string;

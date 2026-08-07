@@ -14,7 +14,7 @@ export const springConfig = {
   stiffness: 100,
   damping: 20,
   mass: 1,
-};
+} as const;
 
 const heroVariants = {
   hidden: { opacity: 0 },
